@@ -456,6 +456,18 @@ ul { margin: 0; padding: 0; list-style: none; }
 .form-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .form-hint { margin-top: 14px; font-size: 13.5px; color: var(--faint); }
 
+/* ---------- Policy pages ---------- */
+.legal { max-width: 760px; }
+.legal .updated { font-family: var(--mono); font-size: 13px; letter-spacing: .04em; color: var(--faint); }
+.legal h2 { font-size: clamp(24px, 2.6vw, 30px); font-weight: 400; letter-spacing: -0.02em; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.legal h3 { font-size: 19px; font-weight: 500; margin-top: 28px; }
+.legal p, .legal li { color: #c3c6d8; font-size: 16.5px; line-height: 1.7; }
+.legal p { margin-top: 14px; }
+.legal ul { margin-top: 12px; padding-left: 22px; list-style: disc; }
+.legal li { padding: 3px 0; }
+.legal li::marker { color: var(--faint); }
+.legal strong { color: var(--text); font-weight: 500; }
+
 /* ---------- 404 ---------- */
 .nf { min-height: 70vh; display: grid; place-items: center; text-align: center; padding: 160px 0 80px; }
 .nf .hero-ctas { margin-top: 32px; }

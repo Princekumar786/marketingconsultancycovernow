@@ -12,6 +12,7 @@ A plain HTML/CSS/JS site. There is no build step: upload the folder as it is.
 | `packages.html` | Packages and billing questions |
 | `about.html` | About |
 | `contact.html` | Contact form, phone, WhatsApp, email |
+| `refund-policy.html` | Refund and cancellation policy (linked in every footer) |
 | `404.html` | Shown by Cloudflare for any missing page |
 
 Shared files live in `assets/` (`css/styles.css`, `js/main.js`, `favicon.svg`).
@@ -41,4 +42,5 @@ If you use Git instead: connect the repo, leave the build command empty and set 
 - **Domain**: `covernow.co.in` is used in canonical links, `robots.txt` and `sitemap.xml`. Change it there if the site lives elsewhere.
 - **Phone, WhatsApp, email**: they appear in every page and in `assets/js/main.js` (top of the file).
 - **Contact form**: nothing is stored on a server. The form opens the visitor's email app or WhatsApp with their message filled in. To receive form submissions directly, connect a form service (e.g. Formspree) or a Cloudflare Pages Function later.
+- **Refund and cancellation policy**: notice periods (30 days), the 14-day fix window and refund timelines (reply in 2 working days, refund in 7) are in `refund-policy.html`. Check they match your contracts, and change the "Last updated" date when you edit it.
 - **Icons**: Streamline Core Line (free, CC BY 4.0). The credit in the footer is required by that licence. Remove it only if you replace the icons.
